@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="The Great One - อยากยิ่งใหญ่"
+authors="You"
+description='''
+แกะขนเทาผู้ซื่อสัตย์ ที่ซ่อนผู้พิทักษ์ป่าโบราณเอาไว้ภายใน
+อยู่กับมันจนจบเกม แล้วมันจะมอบเกราะจากอนาคตให้เจ้า...
+แต่ถ้าเจ้าทรยศมันครบสิบครั้ง ผู้ยิ่งใหญ่ที่ถูกลืมจะตื่นขึ้น
+'''
+
+[[dependencies.${mod_id}]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

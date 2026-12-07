@@ -1,0 +1,17 @@
+{
+  "entity.greatone.great_sheep": "อยากยิ่งใหญ่",
+  "entity.greatone.forgotten_guardian": "ผู้ยิ่งใหญ่ที่ถูกลืม",
+  "item.greatone.great_sheep_spawn_egg": "ไข่เสก อยากยิ่งใหญ่",
+  "item.greatone.forgotten_guardian_spawn_egg": "ไข่เสก ผู้ยิ่งใหญ่ที่ถูกลืม",
+  "item.greatone.judgment": "Judgment - ดาบแรงโน้มถ่วง",
+  "item.greatone.chosen_sword": "ดาบผู้ถูกเลือก",
+  "item.greatone.chosen_bow": "ธนูผู้ถูกเลือก",
+  "item.greatone.hero_helmet": "หมวกเกราะของวีรบุรุษ",
+  "item.greatone.hero_chestplate": "เสื้อเกราะของวีรบุรุษ",
+  "item.greatone.hero_leggings": "เกราะขาของวีรบุรุษ",
+  "item.greatone.hero_boots": "รองเท้าเกราะของวีรบุรุษ",
+  "item.greatone.future_helmet": "หมวกเกราะจากอนาคต",
+  "item.greatone.future_chestplate": "เสื้อเกราะจากอนาคต",
+  "item.greatone.future_leggings": "เกราะขาจากอนาคต",
+  "item.greatone.future_boots": "รองเท้าเกราะจากอนาคต"
+}
